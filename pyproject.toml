@@ -13,7 +13,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project.scripts]
-my-scaffold = "project_starter_cli.cli:main"
+project-starter-cli = "project_starter_cli.cli:main"
 
 
 [tool.hatch.build.targets.wheel]
